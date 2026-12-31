@@ -1,0 +1,47 @@
+key: uk-diligence-issue-extraction
+display-name: UK Diligence Issue Extraction
+collection: assistant-workflows
+pack: null
+source:
+  repository: anthropics/claude-for-legal
+  commit: 4a6c651889c97cc9140580363c73e0eb17379c2b
+  path: corporate-legal/skills/diligence-issue-extraction
+  name: diligence-issue-extraction
+  version: 1.0.0
+licence:
+  declared: Apache-2.0
+  in-file: LICENSE
+  evidence: file
+author-confirmation:
+  status: not-required
+  reference: null
+review-by: 2027-06-30
+source-file-sha256:
+  SKILL.md: 3150d1643035397e387fbeb1025000916029f0d8aea9b653573f3db35f4d4402
+dropped-files: []
+dropped-frontmatter-keys:
+  - argument-hint
+rewritten-script-spans: []
+edits-applied:
+  - file: SKILL.md
+    op: replace
+    reason: rewritten for a target in England and Wales; US corporate, discovery and filing concepts removed
+    category: accuracy
+  - file: SKILL.md
+    op: appendSection
+    reason: Companies Act 2006 register and charge checks, authority, directors' conflicts, TUPE, limitation and property checks added as flags
+    category: accuracy
+  - file: SKILL.md
+    op: appendSection
+    reason: evidence discipline separates an issue from a gap from a question, and forbids an invented materiality threshold
+    category: accuracy
+  - file: SKILL.md
+    op: appendSection
+    reason: Claude Code plugin matter and workspace machinery removed, since it has no equivalent in this application
+    category: platform
+  - file: SKILL.md
+    op: appendSection
+    reason: ask-first capped at three questions with an answer-anyway path that states the assumption
+    category: platform
+waivers: []
+reviewers: []

@@ -1,0 +1,46 @@
+key: uk-contract-review
+display-name: UK Contract Review
+collection: assistant-workflows
+pack: null
+source:
+  repository: anthropics/knowledge-work-plugins
+  commit: cda82fc853026cda5cfac488ea6d931cf5c89859
+  path: legal/skills/review-contract
+  name: review-contract
+  version: 1.3.0
+licence:
+  declared: Apache-2.0
+  in-file: LICENSE
+  evidence: file
+author-confirmation:
+  status: not-required
+  reference: null
+review-by: 2027-06-30
+source-file-sha256: {}
+dropped-files: []
+dropped-frontmatter-keys:
+  - argument-hint
+rewritten-script-spans: []
+edits-applied:
+  - file: SKILL.md
+    op: replace
+    reason: rewritten for England and Wales; US clause positions removed
+    category: accuracy
+  - file: SKILL.md
+    op: appendSection
+    reason: governing law gate refuses an uncovered law before review
+    category: accuracy
+  - file: SKILL.md
+    op: appendSection
+    reason: playbook required before any GREEN; the generic-standards baseline can only grade YELLOW or RED
+    category: accuracy
+  - file: SKILL.md
+    op: appendSection
+    reason: English law checks added as flags, never conclusions
+    category: accuracy
+  - file: SKILL.md
+    op: appendSection
+    reason: CLM routing replaced with the matter's documents
+    category: platform
+waivers: []
+reviewers: []

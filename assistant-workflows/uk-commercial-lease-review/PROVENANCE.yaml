@@ -1,0 +1,46 @@
+key: uk-commercial-lease-review
+display-name: UK Commercial Lease Review
+collection: assistant-workflows
+pack: null
+source:
+  repository: hythevc/mike-skills
+  commit: d8673116931df83810a67470f8d57c56f2e91523
+  path: assistant-workflows/commercial-lease-review
+  name: commercial-lease-review
+  version: 1.0.0
+licence:
+  declared: MIT
+  in-file: LICENSE
+  evidence: file
+author-confirmation:
+  status: not-required
+  reference: null
+review-by: 2027-06-30
+source-file-sha256:
+  SKILL.md: 013ab2e31ed4375f6d5491a0bdd6b37d0f42895ddb40801301a386f50dcddae1
+dropped-files: []
+dropped-frontmatter-keys: []
+rewritten-script-spans: []
+edits-applied:
+  - file: SKILL.md
+    op: replace
+    reason: rewritten for England and Wales; US lease concepts removed
+    category: accuracy
+  - file: SKILL.md
+    op: appendSection
+    reason: security of tenure and contracting out, break conditions, rent review, dilapidations, alienation, guarantees and stamp duty land tax added as checks to verify
+    category: accuracy
+  - file: SKILL.md
+    op: appendSection
+    reason: break clause calendar added as a dated table with notice deadlines and conditions
+    category: platform
+  - file: SKILL.md
+    op: appendSection
+    reason: refuses Scottish, Northern Irish and non-UK leases explicitly
+    category: accuracy
+  - file: SKILL.md
+    op: appendSection
+    reason: ask-first capped at three questions with an answer-anyway path that states the assumption
+    category: platform
+waivers: []
+reviewers: []

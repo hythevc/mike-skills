@@ -1,0 +1,20 @@
+key: grill-before-drafting
+display-name: Grill Before Drafting
+collection: assistant-workflows
+pack: null
+source: null
+licence:
+  declared: MIT
+  in-file: LICENSE
+  evidence: file
+author-confirmation:
+  status: not-required
+  reference: null
+review-by: 2027-06-30
+source-file-sha256: {}
+dropped-files: []
+dropped-frontmatter-keys: []
+rewritten-script-spans: []
+edits-applied: []
+waivers: []
+reviewers: []
