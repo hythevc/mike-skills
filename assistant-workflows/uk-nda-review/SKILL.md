@@ -65,10 +65,10 @@ Each of these is a check, not a conclusion. Put the reason in the row and say wh
 
 - Restraint of trade. A non-compete or non-solicit is enforceable only so far as it protects a legitimate business interest and goes no further than reasonable in time, area and scope. Flag every restraint, give its duration and scope, and say what would have to be shown to justify it.
 - Liability limits on standard terms. Where one party's liability is capped or excluded and the agreement is on that party's written standard terms, the reasonableness test in the Unfair Contract Terms Act 1977 applies. Flag it and name which party it protects.
-- Stipulated sums. A clause fixing a sum payable on breach may be unenforceable as a penalty if it is not a genuine estimate of loss. Flag the penalty risk without deciding it.
+- Stipulated sums. A sum payable on breach is a penalty only if it fails the test in Cavendish Square Holding BV v Talal El Makdessi: the clause must protect a legitimate interest, and the sum must be out of proportion to that interest. A stipulated sum is not a defect in itself, and a standalone trigger for payment is not a penalty. Flag the clause only where the sum looks out of proportion to the interest it protects, and say what would have to be shown.
 - Entire agreement and non-reliance. Check both are present and mutual, because they are what defeats a later claim that something said in negotiation was relied on.
 - Third-party rights. Check whether the Contracts (Rights of Third Parties) Act 1999 is excluded, and whether an affiliate that is not a party needs to enforce the agreement.
-- Form of execution. An NDA signed by both parties needs no consideration. One signed by a single party may need to be executed as a deed. Flag a mismatch between the signature blocks and the operative words.
+- Consideration and form. A contract needs consideration or deed form, and two signatures are not consideration: mutual signature does not by itself supply it. Check what each side gives. The mutual exchange of confidentiality obligations usually is consideration, but a one-way NDA signed only by the receiving party may leave nothing moving from the disclosing party, and then it may need to be executed as a deed. Flag the point where the signature blocks or the operative words leave it unclear.
 - Consumer or worker party. If either side is a consumer or an individual worker, say that consumer or employment protections may override the negotiated terms and flag it for review. Do not apply the commercial analysis.
 
 ## Source discipline

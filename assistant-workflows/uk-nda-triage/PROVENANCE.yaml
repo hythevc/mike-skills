@@ -1,0 +1,46 @@
+key: uk-nda-triage
+display-name: UK NDA Triage
+collection: assistant-workflows
+pack: null
+source:
+  repository: anthropics/knowledge-work-plugins
+  commit: cda82fc853026cda5cfac488ea6d931cf5c89859
+  path: legal/skills/triage-nda
+  name: triage-nda
+  version: 1.3.0
+licence:
+  declared: Apache-2.0
+  in-file: LICENSE
+  evidence: file
+author-confirmation:
+  status: not-required
+  reference: null
+review-by: 2027-06-30
+source-file-sha256: {}
+dropped-files: []
+dropped-frontmatter-keys:
+  - argument-hint
+rewritten-script-spans: []
+edits-applied:
+  - file: SKILL.md
+    op: replace
+    reason: rewritten for England and Wales; US default playbook positions removed
+    category: accuracy
+  - file: SKILL.md
+    op: appendSection
+    reason: governing law gate refuses a law this deployment does not cover, before the NDA is screened
+    category: accuracy
+  - file: SKILL.md
+    op: appendSection
+    reason: playbook required before GREEN; the upstream path to green on market-standard defaults is removed
+    category: accuracy
+  - file: SKILL.md
+    op: appendSection
+    reason: English red and yellow lists, each rule firing on its own with its clause
+    category: accuracy
+  - file: SKILL.md
+    op: appendSection
+    reason: connector steps replaced with the document in the matter
+    category: platform
+waivers: []
+reviewers: []

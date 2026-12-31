@@ -4,3 +4,4 @@ Source: hythevc/mike-skills@d867311 assistant-workflows/commercial-lease-review 
 - Changed: output adds the break calendar and a missing terms list.
 - Removed: US lease concepts and any statutory rate or deadline stated from memory.
 - Reviewed by: pending legal review.
+- Corrected (legal read, 31 Dec): land transaction tax in Wales, stamp duty land tax in England, since 1 April 2018; contracting out of the 1954 Act now records both routes under the 2003 Order, with the statutory declaration only one of them.

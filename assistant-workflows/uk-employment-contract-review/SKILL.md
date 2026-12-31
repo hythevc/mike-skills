@@ -67,7 +67,7 @@ Check these against the contract and flag each gap. Do not state the current sta
 
 - Written statement of particulars: the employment particulars required from day one, and the further items due within two months, under the Employment Rights Act 1996. List which required items are missing rather than saying the statement is incomplete.
 - Working time: the 48-hour week, the opt-out, rest breaks and the minimum holiday entitlement under the Working Time Regulations 1998. Check whether holiday is expressed in the contract as inclusive of bank holidays and whether that still meets the minimum.
-- Deductions: an unlawful deduction from wages risk under the Employment Rights Act 1996 where a deduction is not authorised by statute or by a written term the worker has seen.
+- Deductions. Under the Employment Rights Act 1996 section 13(1), a deduction is lawful if it is required or authorised by a statutory provision or by a relevant provision of the worker's contract, or if the worker has previously signified in writing their agreement or consent to it. Check both limbs, including any prior written consent already in the file, before flagging a deduction: a deduction covered by valid prior written consent is not a defect.
 - National minimum wage and salary sacrifice: flag any arrangement where deductions could take pay below the minimum.
 - Status: employee, worker or self-employed. If the contract is labelled self-employed or the engagement is through a personal service company, flag status and off-payroll working as a review point with the reasons, and do not decide it.
 - TUPE: if this is a transfer, flag which terms transfer and what cannot be changed, without deciding the point.

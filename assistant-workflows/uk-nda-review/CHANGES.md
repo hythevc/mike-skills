@@ -4,3 +4,4 @@ Source: hythevc/mike-skills@d867311 assistant-workflows/nda-review (jurisdiction
 - Changed: output table columns now carry the clause reference and the reason for the side represented.
 - Removed: nothing from the source procedure that applies to England and Wales.
 - Reviewed by: pending legal review.
+- Corrected (legal read, 31 Dec): mutual signatures do not supply consideration, so the deed point is stated properly; the penalty test is now Cavendish v Makdessi (legitimate interest, out of proportion), and a stipulated sum is not a defect in itself.

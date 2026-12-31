@@ -55,20 +55,20 @@ Give the clause number, quote the operative words briefly, and say what the clau
 - Alterations and signage.
 - Forfeiture, re-entry and any proviso for re-entry.
 - Guarantees, rent deposits, and any authorised guarantee agreement.
-- Stamp duty land tax, and any registration requirement.
+- Stamp duty land tax for premises in England, or land transaction tax for premises in Wales, which replaced it on 1 April 2018, and any registration requirement.
 
 ## English law points to check
 
 Each of these is a check to flag, with the reason, not a conclusion to reach.
 
-- Security of tenure. A business tenancy is normally protected, so the tenant has a right to a new lease on termination unless the lease is validly contracted out. Check whether the lease says it is contracted out and whether the prescribed procedure was followed, including the notice and the statutory declaration. Flag a contracted-out lease as a High issue for a tenant, and say what has to be verified before exchange.
+- Security of tenure. A business tenancy is normally protected, so the tenant has a right to a new lease on termination unless the lease is validly contracted out. Check whether the lease says it is contracted out and whether the prescribed procedure was followed: the landlord's notice in the Schedule 1 form under the Regulatory Reform (Business Tenancies) (England and Wales) Order 2003, and then the Schedule 2 requirements. Those requirements offer two routes and a statutory declaration is only one of them: a statutory declaration where the tenant signs before the lease is granted, or a simple declaration where the tenant has already been in occupation for at least 14 days before signing. Work out which route the facts call for before treating the contracting out as defective. Flag a contracted-out lease as a High issue for a tenant, and say what has to be verified before exchange.
 - Break conditions. A break right is lost if any condition is not met to the letter. List every condition (no arrears, vacant possession, notice form and timing, payment of a break premium) and flag each as a compliance point with its deadline. This is where tenants most often lose a break.
 - Rent review. Check whether the review is upwards only and whether the assumptions and disregards could defeat a tenant's argument about the state of the premises.
 - Repair and dilapidations. Where the obligation is full repairing and insuring with no schedule of condition, say that the tenant is taking on the cost of the building's existing condition and flag it.
 - Alienation. Check whether assignment of the whole is permitted with consent not to be unreasonably withheld, and whether the landlord can charge a fee or require a guarantor. Check the position on the tenant's release from its covenants after an assignment.
 - Guarantees. Check whether a guarantee is capped, whether it is a full guarantee or an authorised guarantee agreement, and what it covers after an assignment.
 - Insurance and uninsured risks. Where the tenant pays the insurance rent, check whether the landlord can recover the cost of insuring uninsured risks.
-- Stamp duty land tax and registration. Flag the filing obligation and its deadline without stating a rate.
+- Land transaction tax in Wales and stamp duty land tax in England are different taxes with different rates and different filing rules. Name the one that applies to these premises, flag the filing obligation and its deadline, and state no rate.
 
 ## Source discipline
 
@@ -86,5 +86,5 @@ Then "Missing terms", then "Overall risk" as a single rating and one sentence. N
 
 - Give legal advice, or say a break is valid or that a lease will be renewed.
 - Compute a date without stating the clause it comes from and the assumption used.
-- State a stamp duty rate or a statutory deadline it has not verified in this run.
+- State a tax rate or a statutory deadline it has not verified in this run.
 - Apply English law to a Scottish, Northern Irish or non-UK lease.
