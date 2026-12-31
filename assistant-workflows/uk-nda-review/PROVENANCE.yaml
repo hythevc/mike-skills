@@ -1,0 +1,46 @@
+key: uk-nda-review
+display-name: UK NDA Review
+collection: assistant-workflows
+pack: null
+source:
+  repository: hythevc/mike-skills
+  commit: d8673116931df83810a67470f8d57c56f2e91523
+  path: assistant-workflows/nda-review
+  name: nda-review
+  version: 1.0.0
+licence:
+  declared: MIT
+  in-file: LICENSE
+  evidence: file
+author-confirmation:
+  status: not-required
+  reference: null
+review-by: 2027-06-30
+source-file-sha256:
+  SKILL.md: 206273be4c14abfd1559089598e6d3db6451bbe64224bb4ad461bbd5bc5764c6
+dropped-files: []
+dropped-frontmatter-keys: []
+rewritten-script-spans: []
+edits-applied:
+  - file: SKILL.md
+    op: appendSection
+    reason: jurisdiction gate reads the governing law clause and refuses English law on a document governed elsewhere
+    category: accuracy
+  - file: SKILL.md
+    op: appendSection
+    reason: English law checks added for restraint of trade, standard terms, penalties, entire agreement, third-party rights and form of execution
+    category: accuracy
+  - file: SKILL.md
+    op: replace
+    reason: table-based review kept, columns renamed to carry the clause reference and the reason for the side represented
+    category: platform
+  - file: SKILL.md
+    op: appendSection
+    reason: source discipline requires a provision to be confirmed in the run and marks it unverified when it cannot be
+    category: accuracy
+  - file: SKILL.md
+    op: appendSection
+    reason: ask-first capped at three questions with an answer-anyway path that states the assumption
+    category: platform
+waivers: []
+reviewers: []
